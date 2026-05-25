@@ -1,0 +1,11 @@
+Flask==2.3.2
+gTTS==2.3.2
+openai==0.27.8
+python-dotenv==1.0.0
+requests
+Werkzeug==2.3.6
+numpy
+pandas
+scikit-learn
+Pillow
+gunicorn

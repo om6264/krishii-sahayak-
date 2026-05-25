@@ -1,0 +1,137 @@
+{
+  "diseases": [
+    {
+      "name": "Early Blight",
+      "crops": ["tomato", "potato"],
+      "symptoms": "Brown spots on lower leaves with concentric rings, yellowing around affected area",
+      "treatment": [
+        "Remove infected leaves immediately and burn them",
+        "Apply copper fungicide or mancozeb every 7-10 days",
+        "Improve air circulation by pruning lower branches",
+        "Avoid overhead watering - use drip irrigation instead",
+        "Rotate crops - don't plant tomato/potato in same spot for 2 years"
+      ],
+      "prevention": [
+        "Use certified disease-free seeds/tubers",
+        "Maintain proper plant spacing for air circulation",
+        "Remove crop residues after harvest",
+        "Avoid working in wet field to prevent spread",
+        "Plant resistant varieties if available"
+      ]
+    },
+    {
+      "name": "Late Blight",
+      "crops": ["tomato", "potato"],
+      "symptoms": "Water-soaked spots on leaves and stems, white mold on leaf undersides, rapid plant death",
+      "treatment": [
+        "Remove and destroy infected plants immediately",
+        "Apply fungicide like chlorothalonil or metalaxyl + mancozeb",
+        "Spray every 7-14 days depending on weather",
+        "Reduce humidity - avoid overhead watering",
+        "Remove lower leaves and improve ventilation"
+      ],
+      "prevention": [
+        "Use resistant varieties (especially for potato)",
+        "Avoid planting in wet areas",
+        "Don't work in fields during rain",
+        "Destroy volunteer plants before planting season",
+        "Monitor weather - spray preventively during cool, wet weather"
+      ]
+    },
+    {
+      "name": "Powdery Mildew",
+      "crops": ["wheat", "cucumber", "grapes"],
+      "symptoms": "White powder-like coating on leaves, stems, and flowers; leaves may curl or wilt",
+      "treatment": [
+        "Spray sulfur-based fungicides (sulfur dust or wettable sulfur)",
+        "Apply neem oil every 7-14 days",
+        "Use potassium bicarbonate for organic control",
+        "Remove heavily infected leaves",
+        "Improve air circulation and reduce leaf wetness"
+      ],
+      "prevention": [
+        "Choose resistant varieties",
+        "Maintain proper spacing between plants",
+        "Avoid over-fertilizing with nitrogen",
+        "Provide adequate water at soil level",
+        "Clean farm tools and equipment"
+      ]
+    },
+    {
+      "name": "Leaf Spot",
+      "crops": ["rice", "wheat", "cotton"],
+      "symptoms": "Small brown spots with reddish borders on leaves, spots may have purple halo",
+      "treatment": [
+        "Remove infected leaves and plant residues",
+        "Apply copper-based fungicide",
+        "Spray mancozeb or carbendazim every 10-14 days",
+        "Maintain proper plant density",
+        "Avoid overhead irrigation"
+      ],
+      "prevention": [
+        "Use disease-free seeds",
+        "Rotate crops annually",
+        "Destroy crop residues after harvest",
+        "Maintain field hygiene",
+        "Ensure proper drainage"
+      ]
+    },
+    {
+      "name": "Rust",
+      "crops": ["wheat", "cotton"],
+      "symptoms": "Orange or reddish-brown powdery pustules on leaf undersides; yellow spots on upper surface",
+      "treatment": [
+        "Apply sulfur fungicide (if temp below 25°C)",
+        "Use triazole fungicides (propiconazole, hexaconazole) for high temperatures",
+        "Spray every 10-14 days if disease present",
+        "Remove infected leaves",
+        "Improve air circulation"
+      ],
+      "prevention": [
+        "Use resistant wheat varieties",
+        "Plant disease-free seeds",
+        "Rotate crops",
+        "Destroy volunteer plants",
+        "Monitor weather - spray during cool, wet periods"
+      ]
+    },
+    {
+      "name": "Bacterial Wilt",
+      "crops": ["cotton", "tomato", "cucumber"],
+      "symptoms": "Sudden wilting of leaves, yellow foliage, brown streaks inside stems",
+      "treatment": [
+        "No chemical cure - remove and destroy infected plants",
+        "Disinfect pruning tools with bleach",
+        "Avoid working in infected field when wet",
+        "Control insect vectors (leaf beetles, aphids)",
+        "Plant next season after 3-4 months"
+      ],
+      "prevention": [
+        "Use certified disease-free seeds",
+        "Plant resistant varieties if available",
+        "Control insect vectors with insecticides",
+        "Avoid planting susceptible crops in same field",
+        "Maintain crop hygiene"
+      ]
+    },
+    {
+      "name": "Mosaic Virus",
+      "crops": ["tobacco", "potato", "cucumber"],
+      "symptoms": "Yellow and green mottled pattern on leaves, leaf curling, stunted growth, distorted fruit",
+      "treatment": [
+        "No chemical cure for viral infections",
+        "Remove and destroy infected plants immediately",
+        "Control aphids and other insect vectors with insecticides",
+        "Disinfect equipment with bleach solution",
+        "Plant disease-free seeds next season"
+      ],
+      "prevention": [
+        "Use virus-free seeds and tubers",
+        "Control aphid vectors with neem oil or insecticides",
+        "Remove weeds which can harbor virus",
+        "Don't touch plants when wet",
+        "Rotate crops with non-susceptible varieties"
+      ]
+    }
+  ]
+}
